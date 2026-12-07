@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruleta jmen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="wheel-box">
+      <canvas id="wheel" width="600" height="600"></canvas>
+    </section>
+
+    <section class="panel">
+      <h1>🎰 Ruleta jmen</h1>
+      <label for="names">Jména (každé na nový řádek):</label>
+      <textarea id="names" rows="12">Anna
+Petr
+Jana
+Tomáš
+Lucie
+Martin
+Eva
+Jakub</textarea>
+
+      <label class="check">
+        <input type="checkbox" id="removeWinner"> Po výhře odebrat jméno ze seznamu
+      </label>
+
+      <button id="spin">ROZTOČIT</button>
+      <div id="result">Roztoč kolo a uvidíš…</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
